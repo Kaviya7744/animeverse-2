@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/animeverse-2/static/css/main.4fda27ab.css",
+    "main.js": "/animeverse-2/static/js/main.f36262a6.js",
+    "index.html": "/animeverse-2/index.html",
+    "main.4fda27ab.css.map": "/animeverse-2/static/css/main.4fda27ab.css.map",
+    "main.f36262a6.js.map": "/animeverse-2/static/js/main.f36262a6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4fda27ab.css",
+    "static/js/main.f36262a6.js"
+  ]
+}
